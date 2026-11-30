@@ -1,0 +1,1 @@
+Заказы на доставку: orders@example.com
